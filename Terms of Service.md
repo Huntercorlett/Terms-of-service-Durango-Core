@@ -76,7 +76,3 @@ These Terms are governed by the laws of **[New Zealand]**, without regard to con
 Questions about these Terms can be sent to:
 
 - **Support server:** [https://discord.gg/k8EAfw4GtU]
-
----
-
-*This document is a general-purpose template and is not a substitute for legal advice. Consider having a lawyer review it before publishing, especially if your Bot is used by servers with users in the EU/UK (GDPR), California (CCPA/CPRA), or other jurisdictions with specific data-protection requirements.*
